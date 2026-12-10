@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Обязательные дисциплины прикладной математики в МИЭМ НИУ ВШЭ для набора 2023 года.">
+  <title>Я - студент ВШЭ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="courses.js" defer></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <span class="masthead">Учёба в ВШЭ</span>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html" aria-current="page">Главная</a></li>
+        <li><a href="feedback.html">Обратная связь</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-layout shell">
+        <div class="intro-copy">
+          <h1 id="page-title">Я - студент <span>ВШЭ</span></h1>
+          <p>Прикладная математика в МИЭМ, набор 2023 года</p>
+          <a class="action-link" href="#disciplines">Дисциплины по курсам</a>
+        </div>
+
+        <figure class="campus">
+          <img src="campus.webp" width="1440" height="1080" fetchpriority="high" alt="Фасад учебного корпуса МИЭМ ВШЭ на Таллинской улице">
+          <figcaption>
+            <div><b>Корпус МИЭМ в Строгине</b><br><span>Таллинская улица, 34</span></div>
+            <small>Фото <a href="https://commons.wikimedia.org/wiki/File:Moscow_State_Institute_of_Electronics_and_Mathematics.jpg">Vlsr1</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="study shell" id="disciplines" aria-labelledby="study-title">
+      <h2 id="study-title">Обязательные дисциплины</h2>
+      <p class="study-source">Предметы, семинары, практика и экзамены из учебных планов МИЭМ. Программы дисциплин есть в <a href="https://www.hse.ru/ba/am/courses/">каталоге ВШЭ</a></p>
+
+      <div class="year-tabs" role="tablist" aria-label="Курс обучения" hidden>
+        <button type="button" role="tab" id="tab-year-1" aria-controls="year-1" aria-selected="true">1 курс</button>
+        <button type="button" role="tab" id="tab-year-2" aria-controls="year-2" aria-selected="false" tabindex="-1">2 курс</button>
+        <button type="button" role="tab" id="tab-year-3" aria-controls="year-3" aria-selected="false" tabindex="-1">3 курс</button>
+        <button type="button" role="tab" id="tab-year-4" aria-controls="year-4" aria-selected="false" tabindex="-1">4 курс</button>
+      </div>
+
+      <section class="course-year" id="year-1" aria-labelledby="heading-year-1">
+        <div class="year-header">
+          <h3 class="year-heading" id="heading-year-1">1 курс <small>2023/24</small></h3>
+          <a href="https://www.hse.ru/dbs/education/UnitedWorkPlan_8288120414_8288121575.pdf">Рабочий план 1-го курса (PDF)</a>
+        </div>
+        <section class="course-group">
+          <h4 class="course-group-title">Профильные дисциплины</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Алгебра</h5>
+              <p><b>Что изучают</b> Комплексные числа, многочлены, группы, кольца и поля</p>
+              <p><strong>Результат</strong> Выполнять операции с комплексными числами, определять число вещественных корней и доказывать свойства групп <a href="https://www.hse.ru/edu/courses/838216051" aria-label="Карточка ВШЭ «Алгебра»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Алгоритмизация и программирование</h5>
+              <p><b>Что изучают</b> Язык C, функции, массивы, указатели, управление памятью, поиск и сортировка</p>
+              <p><strong>Результат</strong> Реализовывать алгоритмы, работать с файлами и отлаживать программы на C <a href="https://www.hse.ru/edu/courses/838214622" aria-label="Карточка ВШЭ «Алгоритмизация и программирование»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Дискретная математика</h5>
+              <p><b>Что изучают</b> Комбинаторика, графы, деревья и выпуклые многогранники</p>
+              <p><strong>Результат</strong> Решать задачи выбора и считать варианты с учётом симметрии по формуле Бернсайда <a href="https://www.hse.ru/edu/courses/838248502" aria-label="Карточка ВШЭ «Дискретная математика»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Линейная алгебра и аналитическая геометрия</h5>
+              <p><b>Что изучают</b> Матрицы, векторные пространства и геометрия в координатах</p>
+              <p><strong>Результат</strong> Решать системы линейных уравнений, вычислять определители и обратные матрицы <a href="https://www.hse.ru/edu/courses/838233082" aria-label="Карточка ВШЭ «Линейная алгебра и аналитическая геометрия»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Математический анализ</h5>
+              <p><b>Что изучают</b> Пределы, непрерывность, производные, интегралы и ряды</p>
+              <p><strong>Результат</strong> Исследовать функции, вычислять пределы и интегралы, проверять сходимость рядов <a href="https://www.hse.ru/edu/courses/838218458" aria-label="Карточка ВШЭ «Математический анализ»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Физика</h5>
+              <p><b>Что изучают</b> Механика, колебания и волны, термодинамика и электромагнетизм</p>
+              <p><strong>Результат</strong> Применять физические законы к расчётным задачам и объяснять наблюдаемые явления <a href="https://www.hse.ru/edu/courses/838231216" aria-label="Карточка ВШЭ «Физика»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Компьютерный практикум 1</h5>
+              <p><b>Что изучают</b> Системы счисления, архитектура процессора и команды ассемблера</p>
+              <p><strong>Результат</strong> Переводить числа между системами счисления и писать базовые программы на ассемблере <a href="https://www.hse.ru/edu/courses/838227372" aria-label="Карточка ВШЭ «Компьютерный практикум 1»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Семинары и проекты</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Проектный семинар «Python в науке и инженерии»</h5>
+              <p><b>Что изучают</b> Вычисления на Python с NumPy, SciPy, Pandas и Matplotlib</p>
+              <p><strong>Результат</strong> Реализовывать вычислительные алгоритмы и визуализировать результаты <a href="https://www.hse.ru/edu/courses/838233936" aria-label="Карточка ВШЭ «Проектный семинар «Python в науке и инженерии»»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Профориентационный семинар «Введение в специальность»</h5>
+              <p><b>Что изучают</b> Применение математики в технике, вычислительное моделирование и направления исследований МИЭМ</p>
+              <p><strong>Результат</strong> Понимать, где применяются математические модели и какие задачи решают прикладные математики <a href="https://www.hse.ru/edu/courses/838215693" aria-label="Карточка ВШЭ «Профориентационный семинар «Введение в специальность»»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Курсовая работа по математическому анализу</h5>
+              <p><b>Что изучают</b> Задача по одной из тем математического анализа</p>
+              <p><strong>Результат</strong> Самостоятельно разобрать задачу и оформить решение с обоснованием <a href="https://www.hse.ru/dbs/education/UnitedWorkPlan_8288120414_8288121575.pdf" aria-label="План, позиция «Курсовая работа по математическому анализу»">В учебном плане</a></p>
+            </article>
+            <article class="subject">
+              <h5>Проект 1 курса</h5>
+              <p><b>Что изучают</b> Учебный проект первого года</p>
+              <p><strong>Результат</strong> Поставить задачу, выбрать способ решения и представить результат <a href="https://www.hse.ru/dbs/education/UnitedWorkPlan_8288120414_8288121575.pdf" aria-label="План, позиция «Проект 1 курса»">В учебном плане</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Общий цикл</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>История России</h5>
+              <p><b>Что изучают</b> Основные периоды истории России от древности до современности</p>
+              <p><strong>Результат</strong> Связывать события с эпохой и аргументировать выводы об исторических процессах <a href="https://www.hse.ru/edu/courses/838218229" aria-label="Карточка ВШЭ «История России»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Основы российской государственности</h5>
+              <p><b>Что изучают</b> История, ценности и политическое устройство России</p>
+              <p><strong>Результат</strong> Объяснять, как устроены современные российские институты и как они развивались <a href="https://www.hse.ru/edu/courses/838229839" aria-label="Карточка ВШЭ «Основы российской государственности»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Правовая грамотность</h5>
+              <p><b>Что изучают</b> Договоры, собственность, суды, трудовые отношения и налоги</p>
+              <p><strong>Результат</strong> Ориентироваться в правовых вопросах повседневной жизни и предпринимательства <a href="https://www.hse.ru/edu/courses/838222902" aria-label="Карточка ВШЭ «Правовая грамотность»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Безопасность жизнедеятельности</h5>
+              <p><b>Что изучают</b> Безопасное поведение и риски в чрезвычайных ситуациях</p>
+              <p><strong>Результат</strong> Распознавать угрозы и выбирать действия, которые снижают риск <a href="https://www.hse.ru/edu/courses/838225946" aria-label="Карточка ВШЭ «Безопасность жизнедеятельности»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Физическая культура</h5>
+              <p><b>Что изучают</b> Практические занятия по физической подготовке</p>
+              <p><strong>Результат</strong> Поддерживать физическую форму и развивать привычку к регулярной нагрузке <a href="https://www.hse.ru/edu/courses/838222327" aria-label="Карточка ВШЭ «Физическая культура»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Экзамены</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Внутренний экзамен по английскому языку (<i lang="en">English Language Integrative Exam</i>)</h5>
+              <p><b>Что проверяют</b> Итоговая языковая проверка на первом курсе</p>
+              <p><strong>Результат</strong> Подтвердить владение английским в рамках требований первого курса <a href="https://www.hse.ru/edu/courses/838216961" aria-label="Карточка ВШЭ «Внутренний экзамен по английскому языку (English Language Integrative Exam)»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Независимый экзамен по цифровой грамотности</h5>
+              <p><b>Что проверяют</b> Поиск и проверка информации, применение цифровых инструментов</p>
+              <p><strong>Результат</strong> Оценивать достоверность источников и выбирать инструменты для решения задач <a href="https://www.hse.ru/edu/courses/838221360" aria-label="Карточка ВШЭ «Независимый экзамен по цифровой грамотности»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="course-year" id="year-2" aria-labelledby="heading-year-2">
+        <div class="year-header">
+          <h3 class="year-heading" id="heading-year-2">2 курс <small>2024/25</small></h3>
+          <a href="https://www.hse.ru/dbs/education/UnitedWorkPlan_8288120414_8288121576.pdf">Рабочий план 2-го курса (PDF)</a>
+        </div>
+        <section class="course-group">
+          <h4 class="course-group-title">Профильные дисциплины</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Алгоритмизация и программирование</h5>
+              <p><b>Что изучают</b> C++, объектно-ориентированное программирование, стандартная библиотека, Git и CMake</p>
+              <p><strong>Результат</strong> Проектировать программы из связанных объектов, организовывать сборку и тестирование <a href="https://www.hse.ru/edu/courses/902174925" aria-label="Карточка ВШЭ «Алгоритмизация и программирование»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Дифференциальные уравнения</h5>
+              <p><b>Что изучают</b> Обыкновенные дифференциальные уравнения, линейные системы и устойчивость</p>
+              <p><strong>Результат</strong> Решать задачи с начальным условием, строить интегральные кривые и исследовать устойчивость <a href="https://www.hse.ru/edu/courses/902174502" aria-label="Карточка ВШЭ «Дифференциальные уравнения»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Математический анализ</h5>
+              <p><b>Что изучают</b> Продолжение анализа: интегралы и функциональные ряды</p>
+              <p><strong>Результат</strong> Разлагать функции в ряды и применять методы интегрирования в прикладных задачах <a href="https://www.hse.ru/edu/courses/902180013" aria-label="Карточка ВШЭ «Математический анализ»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Теоретическая механика</h5>
+              <p><b>Что изучают</b> Кинематика, статика и динамика точек и твёрдых тел</p>
+              <p><strong>Результат</strong> Строить математические модели движения и равновесия механических систем <a href="https://www.hse.ru/edu/courses/902178078" aria-label="Карточка ВШЭ «Теоретическая механика»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Теория вероятностей и математическая статистика</h5>
+              <p><b>Что изучают</b> Случайные величины, распределения, выборочные оценки и линейная регрессия</p>
+              <p><strong>Результат</strong> Считать условные вероятности, строить доверительные интервалы и проверять гипотезы <a href="https://www.hse.ru/edu/courses/902176520" aria-label="Карточка ВШЭ «Теория вероятностей и математическая статистика»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Теория функций комплексного переменного</h5>
+              <p><b>Что изучают</b> Аналитические функции, комплексные ряды, особые точки и вычеты</p>
+              <p><strong>Результат</strong> Разлагать функции в ряды Тейлора и Лорана и вычислять интегралы методом вычетов <a href="https://www.hse.ru/edu/courses/902184452" aria-label="Карточка ВШЭ «Теория функций комплексного переменного»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Физика</h5>
+              <p><b>Что изучают</b> Продолжение курса физики и разбор физических моделей</p>
+              <p><strong>Результат</strong> Применять законы физики при решении расчётных задач второго года <a href="https://www.hse.ru/edu/courses/858746628" aria-label="Карточка ВШЭ «Физика»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Функциональный анализ</h5>
+              <p><b>Что изучают</b> Метрические и нормированные пространства, мера, интеграл Лебега и линейные операторы</p>
+              <p><strong>Результат</strong> Исследовать сходимость и непрерывность в пространствах функций, применять свойства операторов <a href="https://www.hse.ru/edu/courses/902193248" aria-label="Карточка ВШЭ «Функциональный анализ»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Компьютерный практикум 2</h5>
+              <p><b>Что изучают</b> Работа в Wolfram Mathematica, задачи анализа и вычисление корней</p>
+              <p><strong>Результат</strong> Выполнять символьные и численные расчёты и проверять их результаты <a href="https://www.hse.ru/edu/courses/902184662" aria-label="Карточка ВШЭ «Компьютерный практикум 2»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Семинары и проекты</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>НИС «Дополнительные главы алгебры»</h5>
+              <p><b>Что изучают</b> Группы, бинарные операции, изоморфизмы, циклические и абелевы группы</p>
+              <p><strong>Результат</strong> Различать типы групп, исследовать их свойства и доказывать утверждения о них <a href="https://www.hse.ru/edu/courses/902183382" aria-label="Карточка ВШЭ «НИС «Дополнительные главы алгебры»»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>НИС «Современные инструменты компьютерных вычислений»</h5>
+              <p><b>Что изучают</b> Research Seminar «Modern Computer Calculation Tools»</p>
+              <p><strong>Результат</strong> Использовать вычислительные средства при разборе математических задач <a href="https://www.hse.ru/edu/courses/902194794" aria-label="Карточка ВШЭ «НИС «Современные инструменты компьютерных вычислений»»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Проект 2 курса</h5>
+              <p><b>Что изучают</b> Учебный проект второго года</p>
+              <p><strong>Результат</strong> Выбрать метод решения, выполнить работу и представить её результаты <a href="https://www.hse.ru/dbs/education/UnitedWorkPlan_8288120414_8288121576.pdf" aria-label="План, позиция «Проект 2 курса»">В учебном плане</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Общий цикл</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Физическая культура</h5>
+              <p><b>Что изучают</b> Практические занятия по физической подготовке</p>
+              <p><strong>Результат</strong> Продолжать регулярные занятия и развивать физическую выносливость <a href="https://www.hse.ru/dbs/education/UnitedWorkPlan_8288120414_8288121576.pdf" aria-label="План, позиция «Физическая культура»">В учебном плане</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Экзамены и проверки</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Внешнее измерение цифровых компетенций. Входной контроль</h5>
+              <p><b>Что проверяют</b> Диагностика навыков работы с данными и знания основных понятий анализа данных и ИИ</p>
+              <p><strong>Результат</strong> Определить исходный уровень цифровых компетенций <a href="https://www.hse.ru/edu/courses/873605933" aria-label="Карточка ВШЭ «Внешнее измерение цифровых компетенций. Входной контроль»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Внешнее измерение цифровых компетенций. Промежуточный контроль</h5>
+              <p><b>Что проверяют</b> Повторная проверка навыков в блоке Data Culture</p>
+              <p><strong>Результат</strong> Оценить прогресс в работе с данными и применении изученных понятий <a href="https://www.hse.ru/edu/courses/873593830" aria-label="Карточка ВШЭ «Внешнее измерение цифровых компетенций. Промежуточный контроль»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Независимый экзамен по программированию. Продвинутый уровень</h5>
+              <p><b>Что проверяют</b> Контроль навыков алгоритмизации и программирования</p>
+              <p><strong>Результат</strong> Самостоятельно решить задачу и реализовать её решение в коде <a href="https://www.hse.ru/edu/courses/902189874" aria-label="Карточка ВШЭ «Независимый экзамен по программированию. Продвинутый уровень»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="course-year" id="year-3" aria-labelledby="heading-year-3">
+        <div class="year-header">
+          <h3 class="year-heading" id="heading-year-3">3 курс <small>2025/26</small></h3>
+          <a href="https://www.hse.ru/dbs/education/sp_UnitedWorkPlan_24308_18000.pdf%3AUnitedWorkPlan_8288120414_8288121577.pdf">Рабочий план 3-го курса (PDF)</a>
+        </div>
+        <section class="course-group">
+          <h4 class="course-group-title">Профильные дисциплины</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Анализ данных и машинное обучение</h5>
+              <p><b>Что изучают</b> Подготовка данных, статистический анализ, обучение на размеченных данных и поиск структуры</p>
+              <p><strong>Результат</strong> Анализировать данные в Python, обучать модели и интерпретировать результаты <a href="https://www.hse.ru/edu/courses/1048827198" aria-label="Карточка ВШЭ «Анализ данных и машинное обучение»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Асимптотические методы</h5>
+              <p><b>Что изучают</b> Приближённые формулы для корней уравнений, сумм и интегралов</p>
+              <p><strong>Результат</strong> Строить асимптотические приближения и понимать, при каких условиях они применимы <a href="https://www.hse.ru/edu/courses/1048827168" aria-label="Карточка ВШЭ «Асимптотические методы»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Базы данных</h5>
+              <p><b>Что изучают</b> Реляционная модель, проектирование схемы и язык SQL</p>
+              <p><strong>Результат</strong> Связывать таблицы, писать запросы и объяснять, как организованы данные <a href="https://www.hse.ru/edu/courses/1048817900" aria-label="Карточка ВШЭ «Базы данных»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Компьютерный практикум 3</h5>
+              <p><b>Что изучают</b> Вычисления на Python, массивы NumPy и ускорение кода с Numba</p>
+              <p><strong>Результат</strong> Решать вычислительные задачи с массивами и оптимизировать выполнение программ <a href="https://www.hse.ru/edu/courses/1048827183" aria-label="Карточка ВШЭ «Компьютерный практикум 3»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Методы оптимизации</h5>
+              <p><b>Что изучают</b> Условный и безусловный экстремум, метод Лагранжа и динамическое программирование</p>
+              <p><strong>Результат</strong> Формулировать задачу оптимизации и проверять, удовлетворяет ли решение ограничениям <a href="https://www.hse.ru/edu/courses/1048817882" aria-label="Карточка ВШЭ «Методы оптимизации»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Операционные системы</h5>
+              <p><b>Что изучают</b> Ядро, процессы, управление памятью и файловые системы</p>
+              <p><strong>Результат</strong> Объяснять, как ОС распределяет ресурсы и обеспечивает работу программ <a href="https://www.hse.ru/edu/courses/1048817866" aria-label="Карточка ВШЭ «Операционные системы»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Теория случайных процессов</h5>
+              <p><b>Что изучают</b> Цепи Маркова и другие модели случайных процессов</p>
+              <p><strong>Результат</strong> Определять свойства случайных процессов и анализировать переходы между состояниями <a href="https://www.hse.ru/edu/courses/1048817891" aria-label="Карточка ВШЭ «Теория случайных процессов»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Уравнения математической физики</h5>
+              <p><b>Что изучают</b> Уравнения в частных производных, модели теплопроводности и волн</p>
+              <p><strong>Результат</strong> Записывать начальные и граничные условия и решать типовые задачи <a href="https://www.hse.ru/edu/courses/1048817874" aria-label="Карточка ВШЭ «Уравнения математической физики»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Функциональный анализ</h5>
+              <p><b>Что изучают</b> Продолжение функционального анализа в рабочем плане третьего курса</p>
+              <p><strong>Результат</strong> Применять аппарат пространств функций и линейных операторов в дальнейших курсах <a href="https://www.hse.ru/edu/courses/1048793691" aria-label="Карточка ВШЭ «Функциональный анализ»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Численные методы</h5>
+              <p><b>Что изучают</b> Вычислительные алгоритмы для приближённого решения математических задач</p>
+              <p><strong>Результат</strong> Выбирать метод и разбирать, как он влияет на точность решения <a href="https://www.hse.ru/edu/courses/1048827160" aria-label="Карточка ВШЭ «Численные методы»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Общий цикл</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Экономика</h5>
+              <p><b>Что изучают</b> Спрос и предложение, выбор потребителя, издержки фирмы и устройство рынков</p>
+              <p><strong>Результат</strong> Анализировать простые рыночные ситуации и решать задачи на экономические показатели <a href="https://www.hse.ru/edu/courses/1048831694" aria-label="Карточка ВШЭ «Экономика»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Проект и практика</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Исследовательский или прикладной проект 3 курса</h5>
+              <p><b>Что изучают</b> Работа над исследовательской или прикладной задачей</p>
+              <p><strong>Результат</strong> Обосновать метод, получить результат и представить его к защите <a href="https://www.hse.ru/dbs/education/sp_UnitedWorkPlan_24308_18000.pdf%3AUnitedWorkPlan_8288120414_8288121577.pdf" aria-label="План, позиция «Исследовательский или прикладной проект 3 курса»">В учебном плане</a></p>
+            </article>
+            <article class="subject">
+              <h5>Производственная практика</h5>
+              <p><b>Что изучают</b> Работа над профессиональной задачей по профилю программы</p>
+              <p><strong>Результат</strong> Применить знания курса на практике и оформить отчёт о работе <a href="https://www.hse.ru/dbs/education/sp_UnitedWorkPlan_24308_18000.pdf%3AUnitedWorkPlan_8288120414_8288121577.pdf" aria-label="План, позиция «Производственная практика»">В учебном плане</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Экзамены и проверки</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Независимый экзамен по английскому языку (Independent English Exam)</h5>
+              <p><b>Что проверяют</b> Проверка уровня английского языка на третьем курсе</p>
+              <p><strong>Результат</strong> Подтвердить владение английским по требованиям независимого экзамена <a href="https://www.hse.ru/edu/courses/1048817906" aria-label="Карточка ВШЭ «Независимый экзамен по английскому языку (Independent English Exam)»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Внешнее измерение цифровых компетенций. Итоговый контроль</h5>
+              <p><b>Что проверяют</b> Проверка навыков анализа и визуализации данных, знания статистики и вероятности</p>
+              <p><strong>Результат</strong> Выбрать способ анализа и визуализации для поставленной задачи <a href="https://www.hse.ru/edu/courses/1048817912" aria-label="Карточка ВШЭ «Внешнее измерение цифровых компетенций. Итоговый контроль»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Независимый экзамен по анализу данных, искусственному интеллекту и генеративным моделям. Продвинутый уровень</h5>
+              <p><b>Что проверяют</b> Обработка данных, статистика, визуализация и применение методов ИИ</p>
+              <p><strong>Результат</strong> Загрузить и обработать данные, выбрать подходящие графики и обосновать решение <a href="https://www.hse.ru/edu/courses/1048817920" aria-label="Карточка ВШЭ «Независимый экзамен по анализу данных, искусственному интеллекту и генеративным моделям. Продвинутый уровень»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="course-year" id="year-4" aria-labelledby="heading-year-4">
+        <div class="year-header">
+          <h3 class="year-heading" id="heading-year-4">4 курс <small>2026/27</small></h3>
+          <a href="https://www.hse.ru/dbs/education/sp_UnitedLearnPlan_24308.pdf%3AUnitedLearnPlan_8288120414.pdf">Сводный учебный план (PDF)</a>
+        </div>
+        <section class="course-group">
+          <h4 class="course-group-title">Профильные дисциплины</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Теория управления</h5>
+              <p><b>Что изучают</b> Математические модели систем автоматического регулирования, обратная связь и устойчивость</p>
+              <p><strong>Результат</strong> Анализировать линейные системы управления и проверять их устойчивость <a href="https://www.hse.ru/edu/courses/1163515131" aria-label="Карточка ВШЭ «Теория управления»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Численные методы</h5>
+              <p><b>Что изучают</b> Продолжение двухгодичного курса численных методов</p>
+              <p><strong>Результат</strong> Реализовывать вычислительные методы и оценивать погрешность приближённых решений <a href="https://www.hse.ru/edu/courses/1163463616" aria-label="Карточка ВШЭ «Численные методы»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Асимптотические методы</h5>
+              <p><b>Что изучают</b> Продолжение курса по асимптотическим приближениям</p>
+              <p><strong>Результат</strong> Применять асимптотический анализ к суммам, интегралам и решениям уравнений <a href="https://www.hse.ru/dbs/education/sp_UnitedLearnPlan_24308.pdf%3AUnitedLearnPlan_8288120414.pdf" aria-label="План, позиция «Асимптотические методы»">В учебном плане</a></p>
+            </article>
+            <article class="subject">
+              <h5>Прикладные стохастические модели</h5>
+              <p><b>Что изучают</b> Потоки событий, марковские процессы с непрерывным временем и системы массового обслуживания</p>
+              <p><strong>Результат</strong> Строить модели очередей и оценивать характеристики их работы <a href="https://www.hse.ru/edu/courses/1163515156" aria-label="Карточка ВШЭ «Прикладные стохастические модели»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Компьютерное зрение</h5>
+              <p><b>Что изучают</b> Обработка изображений и видео, свёртка и нейросетевые методы</p>
+              <p><strong>Результат</strong> Решать задачи компьютерного зрения на Python с библиотеками обработки изображений и машинного обучения <a href="https://www.hse.ru/edu/courses/1163515168" aria-label="Карточка ВШЭ «Компьютерное зрение»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Введение в суперкомпьютерное моделирование</h5>
+              <p><b>Что изучают</b> Производительность вычислительных систем, параллелизм, SIMD и оптимизация кода</p>
+              <p><strong>Результат</strong> Объяснять причины разной скорости работы программ и выбирать способы ускорения вычислений <a href="https://www.hse.ru/edu/courses/1163515180" aria-label="Карточка ВШЭ «Введение в суперкомпьютерное моделирование»">Карточка ВШЭ</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="course-group">
+          <h4 class="course-group-title">Семинары, практика и выпускная работа</h4>
+          <div class="subjects">
+            <article class="subject">
+              <h5>Научно-исследовательский семинар</h5>
+              <p><b>Что изучают</b> Научная литература, обсуждение задач и доклады по исследовательской теме</p>
+              <p><strong>Результат</strong> Представлять промежуточные результаты и обсуждать методы и выводы на семинаре <a href="https://www.hse.ru/edu/courses/1163515144" aria-label="Карточка ВШЭ «Научно-исследовательский семинар»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Преддипломная практика</h5>
+              <p><b>Что изучают</b> Профессиональная работа по теме или профилю выпускного проекта</p>
+              <p><strong>Результат</strong> Собрать и обработать материал для выпускной работы, отчитаться о результатах <a href="https://www.hse.ru/dbs/education/sp_UnitedLearnPlan_24308.pdf%3AUnitedLearnPlan_8288120414.pdf" aria-label="План, позиция «Преддипломная практика»">В учебном плане</a></p>
+            </article>
+            <article class="subject">
+              <h5>Подготовка и защита Project Proposal по теме ВКР</h5>
+              <p><b>Что изучают</b> Подготовка предложения по выпускному проекту на английском языке</p>
+              <p><strong>Результат</strong> Сформулировать вопрос, метод и план исследования и представить их на защите <a href="https://www.hse.ru/edu/courses/1163515190" aria-label="Карточка ВШЭ «Подготовка и защита Project Proposal по теме ВКР»">Карточка ВШЭ</a></p>
+            </article>
+            <article class="subject">
+              <h5>Подготовка выпускной квалификационной работы</h5>
+              <p><b>Что изучают</b> Самостоятельное исследование или прикладная работа по выбранной теме</p>
+              <p><strong>Результат</strong> Оформить постановку, методику, результаты и выводы в выпускной работе <a href="https://www.hse.ru/dbs/education/sp_UnitedLearnPlan_24308.pdf%3AUnitedLearnPlan_8288120414.pdf" aria-label="План, позиция «Подготовка выпускной квалификационной работы»">В учебном плане</a></p>
+            </article>
+            <article class="subject">
+              <h5>Защита выпускной квалификационной работы</h5>
+              <p><b>Что изучают</b> Представление результатов выпускной работы аттестационной комиссии</p>
+              <p><strong>Результат</strong> Обосновать выводы и ответить на вопросы по методике и результатам <a href="https://www.hse.ru/dbs/education/sp_UnitedLearnPlan_24308.pdf%3AUnitedLearnPlan_8288120414.pdf" aria-label="План, позиция «Защита выпускной квалификационной работы»">В учебном плане</a></p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <small>Учебная работа по веб-программированию</small>
+    <a href="https://www.hse.ru/">Сайт НИУ ВШЭ</a>
+  </footer>
+</body>
+</html>

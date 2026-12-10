@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная форма обратной связи для студенческой страницы о Вышке.">
+  <title>Обратная связь | Я - студент ВШЭ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="feedback.js" defer></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <span class="masthead">Учёба в ВШЭ</span>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="feedback.html" aria-current="page">Обратная связь</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="shell feedback-layout">
+    <div class="feedback-intro">
+      <h1>Обратная связь</h1>
+      <p>Можешь задать вопрос о дисциплинах или предложить правку к списку</p>
+      <p class="form-hint" id="form-hint">Это учебная форма. Последний отзыв сохраняется в этом браузере</p>
+    </div>
+
+    <form class="feedback-form" id="feedback-form" method="post" aria-describedby="form-hint">
+      <div class="form-row">
+        <div class="field">
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" autocomplete="given-name" maxlength="60" required>
+        </div>
+        <div class="field">
+          <label for="email">Почта <small>(необязательно)</small></label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="topic">Тема</label>
+        <select id="topic" name="topic" required>
+          <option value="">Выбери тему</option>
+          <option value="study">Учёба</option>
+          <option value="campus">Студенческая жизнь</option>
+          <option value="site">Сайт</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Тип отзыва</legend>
+        <div class="choices">
+          <label><input type="radio" name="kind" value="question" checked> Вопрос</label>
+          <label><input type="radio" name="kind" value="suggestion"> Предложение</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="5" maxlength="1000" required></textarea>
+      </div>
+
+      <label class="consent"><input type="checkbox" name="local-consent" required> Согласен сохранить отзыв в этом браузере</label>
+
+      <div>
+        <button type="submit" disabled>Сохранить отзыв</button>
+        <p id="form-status" class="form-status" role="status" aria-atomic="true"></p>
+        <noscript><p>Для сохранения отзыва включи JavaScript</p></noscript>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer shell">
+    <small>Учебная работа по веб-программированию</small>
+    <a href="https://www.hse.ru/">Сайт НИУ ВШЭ</a>
+  </footer>
+</body>
+</html>
