@@ -6,6 +6,15 @@
   <meta name="description" content="Учебная форма обратной связи для студенческой страницы о Вышке.">
   <title>Обратная связь | Я - студент ВШЭ</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    #feedback-form {
+      align-content: start;
+    }
+
+    #form-hint {
+      margin-bottom: 0;
+    }
+  </style>
   <script src="feedback.js" defer></script>
 </head>
 <body>
@@ -22,7 +31,7 @@
   <main class="shell feedback-layout">
     <div class="feedback-intro">
       <h1>Обратная связь</h1>
-      <p>Можешь задать вопрос о дисциплинах или предложить правку к списку</p>
+      <p style="max-width: 32ch">Можешь задать вопрос о дисциплинах или предложить правку к списку</p>
       <p class="form-hint" id="form-hint">Это учебная форма. Последний отзыв сохраняется в этом браузере</p>
     </div>
 
